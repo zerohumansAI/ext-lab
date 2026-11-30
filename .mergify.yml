@@ -1,0 +1,7 @@
+extends: ext-src-lab
+merge_protections:
+  - name: local-block
+    if:
+      - base = main
+    success_conditions:
+      - check-success = gate
